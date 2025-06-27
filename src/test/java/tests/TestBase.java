@@ -30,12 +30,7 @@ public class TestBase {
         Configuration.browserVersion = System.getProperty("browserVersion", "128.0");
         Configuration.browserSize = System.getProperty("browserSize", "1920x1080");
         Configuration.pageLoadStrategy = "eager";
-        //Configuration.timeout = 5000;
         Configuration.remote = System.getProperty("remoteUrl", "https://user1:1234@selenoid.autotests.cloud/wd/hub");
-        System.out.println(Configuration.browser);
-        System.out.println(Configuration.browserVersion);
-        System.out.println(Configuration.browserSize);
-        System.out.println(Configuration.remote);
 
         DesiredCapabilities capabilities = new DesiredCapabilities();
         capabilities.setCapability("selenoid:options", Map.of(
